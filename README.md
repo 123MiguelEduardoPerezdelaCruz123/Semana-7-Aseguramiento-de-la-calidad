@@ -21,3 +21,4 @@ pytest -q
 - GitHub Actions: `.github/workflows/ci.yml`
 - GitLab CI: `.gitlab-ci.yml`
 - Jenkins: `Jenkinsfile`
+"# Semana-7-Aseguramiento-de-la-calidad"  
